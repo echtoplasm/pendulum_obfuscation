@@ -1,0 +1,59 @@
+# Compiled source files
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# Object & intermediate files
+*.o
+*.obj
+*.lo
+*.la
+*.al
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Static & dynamic libraries
+*.a
+*.lib
+*.dll.a
+
+# Debugging / profiling files
+*.gch
+*.pch
+*.pdb
+*.idb
+*.mod
+*.mod.c
+*.smod
+*.gcno
+*.gcda
+*.gcov
+
+# Build directories
+/build/
+/bin/
+/lib/
+/dist/
+/Debug/
+/Release/
+/out/
+/CMakeFiles/
+/CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# IDE / Editor specific (optional, but handy)
+*.swp
+*.swo
+*.user
+*.workspace
+*.idea/
+*.vscode/
+
+# Logs
+*.log
